@@ -5,7 +5,7 @@
 - 🛠️ **Stack:** Python, SQL, Machine Learning, LLM Workflows, Linux,AfterEffects,RobloxStudio,Blender
 - 🌱 **Focus:** Building real-world data & AI projects while leveling up daily,and roblox gaming projects
 - 💼 **Status:** Open to junior & remote roles
-- 📫 **Contact:** @hursidmahmudov3@gmail.com
+- 📫 **Contact:** hursidmahmudov3@gmail.com
 
 ---
 
